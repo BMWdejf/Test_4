@@ -57,7 +57,7 @@ exports[`Home Page renders successfully 1`] = `
           </a>
         </nav>
         <div
-          class="flex items-center gap-2"
+          class="flex items-center gap-3"
         >
           <button
             aria-expanded="false"
@@ -67,7 +67,7 @@ exports[`Home Page renders successfully 1`] = `
             data-slot="button"
             data-state="closed"
             data-testid="theme-toggle"
-            id="radix-«r0»"
+            id="radix-_r_0_"
             type="button"
           >
             <svg
@@ -136,6 +136,19 @@ exports[`Home Page renders successfully 1`] = `
               Toggle theme
             </span>
           </button>
+          <a
+            class="hidden sm:block text-sm text-muted-foreground hover:text-foreground transition-colors"
+            href="/login"
+          >
+            Sign in
+          </a>
+          <a
+            class="inline-flex items-center justify-center whitespace-nowrap text-sm font-medium transition-all disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive bg-primary text-primary-foreground hover:bg-primary/90 h-8 rounded-md gap-1.5 px-3 has-[>svg]:px-2.5"
+            data-slot="button"
+            href="/sign-up"
+          >
+            Get started
+          </a>
         </div>
       </div>
     </header>
@@ -185,7 +198,7 @@ exports[`Home Page renders successfully 1`] = `
             <a
               class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium transition-all disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive border bg-background shadow-xs hover:bg-accent hover:text-accent-foreground dark:bg-input/30 dark:border-input dark:hover:bg-input/50 h-10 rounded-md px-6 has-[>svg]:px-4 flex items-center gap-2"
               data-slot="button"
-              href="https://github.com/emiliosheinz/loci"
+              href="https://github.com/BMWdejf/Test_4"
               rel="noreferrer"
               target="_blank"
             >
@@ -928,7 +941,7 @@ exports[`Home Page renders successfully 1`] = `
               <a
                 class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium transition-all disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive border bg-background shadow-xs hover:bg-accent hover:text-accent-foreground dark:bg-input/30 dark:border-input dark:hover:bg-input/50 h-10 rounded-md px-6 has-[>svg]:px-4 self-center lg:self-start flex items-center gap-2"
                 data-slot="button"
-                href="https://github.com/emiliosheinz/loci?tab=contributing-ov-file#contributing-to-loci"
+                href="https://github.com/BMWdejf/Test_4/blob/master/CONTRIBUTING.md"
                 rel="noreferrer"
                 target="_blank"
               >
@@ -1199,7 +1212,7 @@ exports[`Home Page renders successfully 1`] = `
               <li>
                 <a
                   class="text-muted-foreground hover:text-foreground transition-colors"
-                  href="https://github.com/emiliosheinz/loci"
+                  href="https://github.com/BMWdejf/Test_4"
                   rel="noreferrer"
                   target="_blank"
                 >
@@ -1209,7 +1222,7 @@ exports[`Home Page renders successfully 1`] = `
               <li>
                 <a
                   class="text-muted-foreground hover:text-foreground transition-colors"
-                  href="https://github.com/users/emiliosheinz/projects/3"
+                  href="https://github.com/BMWdejf/Test_4/issues"
                   rel="noreferrer"
                   target="_blank"
                 >
@@ -1219,7 +1232,7 @@ exports[`Home Page renders successfully 1`] = `
               <li>
                 <a
                   class="text-muted-foreground hover:text-foreground transition-colors"
-                  href="https://github.com/emiliosheinz/loci/releases"
+                  href="https://github.com/BMWdejf/Test_4/releases"
                   rel="noreferrer"
                   target="_blank"
                 >
@@ -1229,7 +1242,7 @@ exports[`Home Page renders successfully 1`] = `
               <li>
                 <a
                   class="text-muted-foreground hover:text-foreground transition-colors"
-                  href="https://github.com/emiliosheinz/loci/wiki"
+                  href="https://github.com/BMWdejf/Test_4/wiki"
                   rel="noreferrer"
                   target="_blank"
                 >
@@ -1246,7 +1259,7 @@ exports[`Home Page renders successfully 1`] = `
             class="text-sm text-muted-foreground"
           >
             © 
-            2025
+            2026
              Loci. All rights reserved.
           </p>
           <div

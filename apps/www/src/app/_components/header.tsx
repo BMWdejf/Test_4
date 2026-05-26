@@ -1,5 +1,7 @@
 import Image from "next/image";
+import Link from "next/link";
 import { ThemeSwitcher } from "@/components/theme-switcher";
+import { Button } from "@/components/ui/button";
 
 export function Header() {
   return (
@@ -42,8 +44,17 @@ export function Header() {
             Open Source
           </a>
         </nav>
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-3">
           <ThemeSwitcher />
+          <Link
+            href="/login"
+            className="hidden sm:block text-sm text-muted-foreground hover:text-foreground transition-colors"
+          >
+            Sign in
+          </Link>
+          <Button asChild size="sm">
+            <Link href="/sign-up">Get started</Link>
+          </Button>
         </div>
       </div>
     </header>
