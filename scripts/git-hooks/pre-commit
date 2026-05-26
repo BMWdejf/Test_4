@@ -1,0 +1,71 @@
+#!/bin/sh
+# Pre-commit quality gates — runs all three mandatory gates before every commit.
+# Install via: ./scripts/install-hooks.sh
+#
+# Gate 1: Static analysis (Biome check)
+# Gate 2: Unit tests (Jest)
+# Gate 3: Production build (Next.js / NestJS)
+
+set -e
+
+BOLD='\033[1m'
+RED='\033[0;31m'
+GREEN='\033[0;32m'
+YELLOW='\033[0;33m'
+RESET='\033[0m'
+
+log_gate() {
+  printf "\n${BOLD}[pre-commit] Gate %s — %s${RESET}\n" "$1" "$2"
+}
+
+log_pass() {
+  printf "${GREEN}[pre-commit] ✓ Gate %s passed${RESET}\n" "$1"
+}
+
+log_fail() {
+  printf "${RED}[pre-commit] ✗ Gate %s failed — commit blocked${RESET}\n" "$1"
+  printf "${YELLOW}[pre-commit] Fix the errors above before committing.${RESET}\n"
+}
+
+# Detect if we are inside a Docker workspace container or on the host.
+# On host, route commands through bin/loci. Inside the container, run directly.
+if [ -f "/.dockerenv" ]; then
+  RUN=""
+else
+  RUN="./bin/loci"
+fi
+
+# ---------------------------------------------------------------------------
+# Gate 1 — Static analysis and formatting
+# ---------------------------------------------------------------------------
+log_gate 1 "Static analysis (Biome)"
+if $RUN pnpm turbo check; then
+  log_pass 1
+else
+  log_fail 1
+  exit 1
+fi
+
+# ---------------------------------------------------------------------------
+# Gate 2 — Unit tests
+# ---------------------------------------------------------------------------
+log_gate 2 "Unit tests (Jest)"
+if $RUN pnpm turbo test; then
+  log_pass 2
+else
+  log_fail 2
+  exit 1
+fi
+
+# ---------------------------------------------------------------------------
+# Gate 3 — Production build
+# ---------------------------------------------------------------------------
+log_gate 3 "Production build"
+if $RUN pnpm turbo build; then
+  log_pass 3
+else
+  log_fail 3
+  exit 1
+fi
+
+printf "\n${GREEN}${BOLD}[pre-commit] All gates passed. Proceeding with commit.${RESET}\n\n"
